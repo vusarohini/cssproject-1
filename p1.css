@@ -1,0 +1,233 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+nav{
+    border:2px;
+    padding:15px;
+}
+li{
+    border: 2px;
+    width: 100px;
+    list-style: none;
+}
+.li1{
+     margin-top: 3px;
+}
+.li2{
+    margin-left: 80%;
+   margin-top: -20px;
+}
+.li3{
+    margin-left: 86%;
+   margin-top: -18px;
+}
+.li4{
+   margin-left: 92%;
+   margin-top: -19px; 
+}
+.image{
+    background-image:url("https://www.w3schools.com/w3images/architect.jpg");
+    height:800px;
+    width:100%;
+    background-size: cover;
+}
+.main{
+    padding:390px;
+    color: white;
+    font-size: 36px;
+}
+.c{
+    font-size: 30px;
+    font-weight: 500;
+    text-indent: 40px;
+}
+.pic1{
+    background-image:url("https://www.w3schools.com/w3images/house5.jpg");
+    height: 250px;
+    width:400px;
+    margin:10px;
+}
+.pic11{
+    border: 2px solid black;
+    color: white;
+    width:140px;
+    background-color: black;
+    font-size: 20px;
+}
+.pic2{
+   background-image:url("https://www.w3schools.com/w3images/house2.jpg");
+    height: 250px;
+    width:400px;
+    margin-left: 420px;
+    margin-top: -260px;
+}
+.pic21{
+    border: 2px solid black;
+    color: white;
+    width:110px;
+    background-color: black;
+    font-size: 20px;
+}
+.pic3{
+    background-image: url("https://www.w3schools.com/w3images/house3.jpg");
+    height:250px;
+    width:400px;
+    margin-left: 830px;
+    margin-top: -250px;
+}
+.pic31{
+    border: 2px solid black;
+    color: white;
+    width:100px;
+    background-color: black;
+    font-size: 20px;
+}
+.pic4{
+    background-image: url("https://www.w3schools.com/w3images/house4.jpg");
+    height:250px;
+    width:400px;
+    margin-left: 1240px;
+    margin-top: -250px;
+}
+.pic41{
+    border: 2px solid black;
+    color: white;
+    width:100px;
+    background-color: black;
+    font-size: 20px;
+}
+.pic5{
+    background-image: url("https://www.w3schools.com/w3images/house2.jpg");
+    height: 250px;
+    width:400px;
+    margin:10px;
+}
+.pic51{
+    border: 2px solid black;
+    color: white;
+    width:130px;
+    background-color: black;
+    font-size: 20px;
+}
+.pic6{
+   background-image:url("https://www.w3schools.com/w3images/house5.jpg");
+    height: 250px;
+    width:400px;
+    margin-left: 420px;
+    margin-top: -260px;
+}
+.pic61{
+    border: 2px solid black;
+    color: white;
+    width:110px;
+    background-color: black;
+    font-size: 20px;
+}
+.pic7{
+    background-image: url("https://www.w3schools.com/w3images/house4.jpg");
+    height:250px;
+    width:400px;
+    margin-left: 830px;
+    margin-top: -250px;
+}
+.pic71{
+    border: 2px solid black;
+    color: white;
+    width:100px;
+    background-color: black;
+    font-size: 20px;
+}
+.pic8{
+    background-image: url("https://www.w3schools.com/w3images/house3.jpg");
+    height:250px;
+    width:400px;
+    margin-left: 1240px;
+    margin-top: -250px;
+}
+.pic81{
+    border: 2px solid black;
+    color: white;
+    width:100px;
+    background-color: black;
+    font-size: 20px;
+}
+.para{
+    font-size: 22px;  
+}
+.line{
+    margin: 7px;
+}
+.line2{
+    margin:20px;
+}
+.container{
+    height:500px;
+    width:400px;
+}
+pre{
+    font-size: 25px;
+}
+.c1{
+    color: gray;
+    font-size: 20px;
+}
+.c2{
+    font-size: 20px;
+}
+.c3{
+    border:2px;
+    padding: 10px;
+    text-align: center;
+    background-color: rgb(225, 220, 220);
+    font-size: 18px;
+}
+.c4{
+    font-size: 30px;
+    font-weight: 500;
+    text-indent: 40px;
+}
+input{
+    width:1645px;
+    font-size: 20px;
+    padding:10px;
+}
+.text{
+    font-size: 20px;
+}
+.msg{
+    color: white;
+    background-color: black;
+    height: 45px;
+    width:180px;
+    font-size: 20px;
+    padding: 10px;
+}
+.msg1{
+     color: white;
+    background-color: black;
+    height:75px;
+    width:100%;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 20px;
+}
+.container2{
+    height:500px;
+    width:400px;
+    margin-left: 410px;
+    margin-top: -518px;
+}
+.container3{
+    height:500px;
+    width:400px;
+    margin-left: 820px;
+    margin-top: -500px;
+} 
+.container4{
+     height:500px;
+    width:400px;
+    margin-left: 1230px;
+    margin-top: -500px;
+}
